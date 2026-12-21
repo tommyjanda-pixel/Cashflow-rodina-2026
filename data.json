@@ -448,7 +448,7 @@
     {
       "name": "XTB",
       "icon": "📊",
-      "value": 171500,
+      "value": 196000,
       "debt": 0,
       "mirek": 0
     },
@@ -496,7 +496,7 @@
     }
   ],
   "assetsSummary": {
-    "totalValue": 25228469,
+    "totalValue": 25252969,
     "totalDebt": 6320000,
     "mirekDebt": 0,
     "debtRatio": 0.25
