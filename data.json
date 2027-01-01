@@ -31,32 +31,32 @@
       "Prosinec"
     ],
     "tomIncome": [
-      71000,
-      82700,
-      60000,
-      73000,
-      156695,
-      107000,
-      39000,
-      101000,
-      80000,
-      95000,
-      52000,
-      135000
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "lenkaIncome": [
-      19000,
-      19000,
-      19000,
-      19000,
-      25500,
-      25500,
-      25500,
-      15000,
-      15000,
-      10000,
-      10000,
-      10000
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "familyCosts": [
       0,
@@ -73,30 +73,30 @@
       0
     ],
     "lenkaCosts": [
-      20000,
-      20000,
-      20000,
-      20000,
-      20000,
-      20000,
-      20000,
-      20000,
-      20000,
-      20000,
-      20000,
-      20000
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "otherExpenses": [
-      75000,
-      105000,
-      84000,
-      45000,
-      62000,
-      15000,
-      10000,
-      5000,
-      15000,
-      10000,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       0,
       0
     ],
@@ -143,46 +143,46 @@
       0
     ],
     "totalIncome": [
-      90000,
-      101700,
-      79000,
-      92000,
-      182195,
-      132500,
-      64500,
-      116000,
-      95000,
-      105000,
-      62000,
-      145000
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "totalExpenses": [
-      155039,
-      185039,
-      164039,
-      125039,
-      142039,
-      95039,
-      82000,
-      77000,
-      95039,
-      90039,
-      80039,
-      80039
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "vh": [
-      -65039,
-      -83339,
-      -85039,
-      -33039,
-      40156,
-      37461,
-      -17500,
-      39000,
-      -39,
-      14961,
-      -18039,
-      64961
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ]
   },
   "cashflow": {
@@ -234,8 +234,8 @@
         "entity": "FO",
         "icon": "👶",
         "day": 0,
-        "month": 10000,
-        "year": 120000
+        "month": 0,
+        "year": 0
       },
       {
         "name": "BF bazar",
@@ -243,12 +243,12 @@
         "type": "aktivum",
         "entity": "FO",
         "icon": "♻️",
-        "day": 230,
-        "month": 7000,
-        "year": 84000
+        "day": 0,
+        "month": 0,
+        "year": 0
       }
     ],
-    "totalIncome": 37000,
+    "totalIncome": 87000,
     "expenses": [
       {
         "name": "ETF Degiro + XTB",
@@ -266,9 +266,9 @@
         "type": "spoření",
         "entity": "FO",
         "icon": "🐣",
-        "day": 33,
-        "month": 1000,
-        "year": 12000
+        "day": 0,
+        "month": 0,
+        "year": 0
       },
       {
         "name": "Ella spoření",
@@ -276,9 +276,9 @@
         "type": "spoření",
         "entity": "FO",
         "icon": "🌸",
-        "day": 33,
-        "month": 1000,
-        "year": 12000
+        "day": 0,
+        "month": 0,
+        "year": 0
       },
       {
         "name": "hypotéky 1+2",
@@ -286,9 +286,9 @@
         "type": "výdaj",
         "entity": "FO",
         "icon": "🏠",
-        "day": 822,
-        "month": 25000,
-        "year": 300000
+        "day": 0,
+        "month": 0,
+        "year": 0
       },
       {
         "name": "Maty školka",
@@ -307,8 +307,8 @@
         "entity": "FO",
         "icon": "💊",
         "day": 0,
-        "month": 820,
-        "year": 9840
+        "month": 0,
+        "year": 0
       },
       {
         "name": "elektřina záloha",
@@ -316,9 +316,9 @@
         "type": "výdaj",
         "entity": "FO",
         "icon": "⚡",
-        "day": 197,
-        "month": 6000,
-        "year": 72000
+        "day": 0,
+        "month": 0,
+        "year": 0
       },
       {
         "name": "Netflix",
@@ -346,9 +346,9 @@
         "type": "výdaj",
         "entity": "FO",
         "icon": "🔔",
-        "day": 2,
-        "month": 60,
-        "year": 720
+        "day": 0,
+        "month": 0,
+        "year": 0
       },
       {
         "name": "Pojištění úvěrů 1+2",
@@ -356,9 +356,9 @@
         "type": "výdaj",
         "entity": "FO",
         "icon": "🛡",
-        "day": 26,
-        "month": 776,
-        "year": 9312
+        "day": 0,
+        "month": 0,
+        "year": 0
       },
       {
         "name": "Pojištění domu",
@@ -366,9 +366,9 @@
         "type": "výdaj",
         "entity": "FO",
         "icon": "🏡",
-        "day": 19,
-        "month": 583,
-        "year": 7000
+        "day": 0,
+        "month": 0,
+        "year": 0
       },
       {
         "name": "Tesla model Y",
@@ -421,41 +421,41 @@
         "year": 0
       }
     ],
-    "totalExpenses": 60439
+    "totalExpenses": 65039
   },
   "assets": [
     {
       "name": "RD Řitka",
       "icon": "🏡",
-      "value": 21000000,
-      "debt": 4100000,
+      "value": 0,
+      "debt": 0,
       "mirek": 0
     },
     {
       "name": "Antala Staška 35%",
       "icon": "🏢",
-      "value": 2520000,
-      "debt": 1820000,
+      "value": 0,
+      "debt": 0,
       "mirek": 0
     },
     {
       "name": "Degiro",
       "icon": "📈",
-      "value": 343000,
+      "value": 0,
       "debt": 0,
       "mirek": 0
     },
     {
       "name": "XTB",
       "icon": "📊",
-      "value": 196000,
+      "value": 0,
       "debt": 0,
       "mirek": 0
     },
     {
       "name": "Portu",
       "icon": "💼",
-      "value": 40000,
+      "value": 0,
       "debt": 0,
       "mirek": 0
     },
@@ -469,36 +469,36 @@
     {
       "name": "Crypto",
       "icon": "₿",
-      "value": 3969,
+      "value": 0,
       "debt": 0,
       "mirek": 0
     },
     {
       "name": "Auto",
       "icon": "🚗",
-      "value": 600000,
-      "debt": 400000,
+      "value": 0,
+      "debt": 0,
       "mirek": 0
     },
     {
       "name": "Tomas challenge",
       "icon": "🏋️",
-      "value": 50000,
+      "value": 0,
       "debt": 0,
       "mirek": 0
     },
     {
       "name": "SportWave",
       "icon": "🌊",
-      "value": 500000,
+      "value": 0,
       "debt": 0,
       "mirek": 0
     }
   ],
   "assetsSummary": {
-    "totalValue": 25252969,
-    "totalDebt": 6320000,
+    "totalValue": 0,
+    "totalDebt": 0,
     "mirekDebt": 0,
-    "debtRatio": 0.25
+    "debtRatio": 0
   }
 }
